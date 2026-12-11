@@ -10,6 +10,7 @@ import { FlowcoBody, FlowcoFigure } from './flowco';
 import { OurNodeDesignBody, OurNodeDesignFigure } from './our-node-design';
 import { NodeTestedBody, NodeTestedFigure } from './node-tested';
 import { NodeAskLessBody, NodeAskLessFigure } from './node-ask-less';
+import { HarnessWeakModelBody, HarnessWeakModelFigure } from './harness-weak-model';
 import { SemanticFilterOnALiveStreamBody, SemanticFilterOnALiveStreamFigure } from './semantic-filter-on-a-live-stream';
 import { SemanticOperatorsBody, SemanticOperatorsFigure } from './semantic-operators';
 import { SqlOverLiveReadingsBody, SqlOverLiveReadingsFigure } from './sql-over-live-readings';
@@ -41,6 +42,21 @@ export type PostMeta = {
 };
 
 export const POSTS: PostMeta[] = [
+  {
+    slug: 'agent-harness-weak-model',
+    area: 'engineering',
+    series: 'agents',
+    part: 1,
+    date: '2026-12-11',
+    readingMinutes: 11,
+    author: 'Dudaji AI team',
+    title: 'Does a good harness make a weak model good? Four agent harnesses on a 7B model, nine rounds',
+    summary:
+      'A fab data agent from open source, run in opencode, pi, Claude Code and a 150-line loop with the same tools, prompt and skills on qwen2.5 7B. Checks in the harness fixed what they could see (wrong-language answers 13 to 0 in one run) but moved scores by 1 to 2 of 60. Reshaping the tools lifted most harnesses at once: apps 2 to 13 of 16, copying an app 10 to 21 of 24. One run moves by up to 4 of 20.',
+    Body: HarnessWeakModelBody,
+    Figure: HarnessWeakModelFigure,
+    video: { src: '/blog/agents/fab-agent-demo.mp4', poster: '/blog/agents/fab-agent-demo-poster.jpg' },
+  },
   {
     slug: 'node-ask-the-model-less',
     area: 'engineering',

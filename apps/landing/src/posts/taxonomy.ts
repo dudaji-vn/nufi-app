@@ -35,6 +35,13 @@ export const AREAS: Area[] = [
           'Asking for data in your own words: semantic operators, SQL over live events, and how much of the work an algorithm can do instead of an LLM.',
         status: 'live',
       },
+      {
+        id: 'agents',
+        name: 'Agents',
+        intro:
+          'Agents for fab data on a small local model: which harness, which tools, which checks, measured on tasks written before each change.',
+        status: 'live',
+      },
     ],
   },
   {
